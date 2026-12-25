@@ -1,0 +1,110 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		AAD34939D7E51D14383B33D1 /* Fmanga.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fmanga.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDEC648A37971E7D1BEFD29B = {isa = PBXFileSystemSynchronizedBuildFileExceptionSet; membershipExceptions = (Info.plist, ); target = 1D059A093D4E999D94DB03D3; };
+		453A336EA2AC26445AC51ADF /* Fmanga */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (DDEC648A37971E7D1BEFD29B, ); path = Fmanga; sourceTree = "<group>"; };
+		A846D2B2B2F50F4A41700B58 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		1B9420B0FBF9C2959DCFEA3D = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B5904753F7FB54250BF95DE9 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		1D059A093D4E999D94DB03D3 /* Fmanga */ = {isa = PBXNativeTarget; buildConfigurationList = BF78C7CD56A2F21E5632EE6C; buildPhases = (A846D2B2B2F50F4A41700B58, 1B9420B0FBF9C2959DCFEA3D, B5904753F7FB54250BF95DE9, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (453A336EA2AC26445AC51ADF, ); name = Fmanga; productName = Fmanga; productReference = AAD34939D7E51D14383B33D1; productType = "com.apple.product-type.application"; };
+		D55E980557E2DDBDC29DD7DF /* FmangaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FmangaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1EBCB9BF25CA8BDAED4BCD68 /* FmangaTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = FmangaTests; sourceTree = "<group>"; };
+		364C90D1E8B038D6B24BEBA9 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		AEE0CC2A0F86323D86233C0A = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		512853944F45A8F47EAF91D2 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		698DC76B309B0EB6D1EB6C27 /* FmangaTests */ = {isa = PBXNativeTarget; buildConfigurationList = 0BF16EE77BE8F6E1CFBE618A; buildPhases = (364C90D1E8B038D6B24BEBA9, AEE0CC2A0F86323D86233C0A, 512853944F45A8F47EAF91D2, ); buildRules = (); dependencies = (EC0D8189BDDB734A028A1F08, ); fileSystemSynchronizedGroups = (1EBCB9BF25CA8BDAED4BCD68, ); name = FmangaTests; productName = FmangaTests; productReference = D55E980557E2DDBDC29DD7DF; productType = "com.apple.product-type.bundle.unit-test"; };
+		0C91E0A7D5FA1721BEC5061E = {isa = PBXContainerItemProxy; containerPortal = AAFD577A32A31B1C53D3CEAE; proxyType = 1; remoteGlobalIDString = 1D059A093D4E999D94DB03D3; remoteInfo = app; };
+		EC0D8189BDDB734A028A1F08 = {isa = PBXTargetDependency; target = 1D059A093D4E999D94DB03D3; targetProxy = 0C91E0A7D5FA1721BEC5061E; };
+		00B0C99A842A858D8A8967AC = {isa = PBXGroup; children = (AAD34939D7E51D14383B33D1, D55E980557E2DDBDC29DD7DF, ); name = Products; sourceTree = "<group>"; };
+		8B0E00DA1911A6B3D47A4F37 = {isa = PBXGroup; children = (453A336EA2AC26445AC51ADF, 1EBCB9BF25CA8BDAED4BCD68, 00B0C99A842A858D8A8967AC, ); sourceTree = "<group>"; };
+		AAFD577A32A31B1C53D3CEAE = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1620; }; buildConfigurationList = 97E19DD1F8A0F2FE17246E10; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, id, Base, ); mainGroup = 8B0E00DA1911A6B3D47A4F37; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = 00B0C99A842A858D8A8967AC; projectDirPath = ""; projectRoot = ""; targets = (1D059A093D4E999D94DB03D3, 698DC76B309B0EB6D1EB6C27, ); };
+		FB8A697C1638A25B997CE1CD /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			ENABLE_TESTABILITY = YES;
+			ONLY_ACTIVE_ARCH = YES;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			GCC_OPTIMIZATION_LEVEL = 0;
+		}; name = Debug; };
+		3529351AEDF12D3C195A0E24 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			SWIFT_COMPILATION_MODE = wholemodule;
+			VALIDATE_PRODUCT = YES;
+		}; name = Release; };
+		97E19DD1F8A0F2FE17246E10 = {isa = XCConfigurationList; buildConfigurations = (FB8A697C1638A25B997CE1CD, 3529351AEDF12D3C195A0E24, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A83B5DE9D242E1002AC4A4D8 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fmanga;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_FILE = Fmanga/Info.plist;
+			INFOPLIST_KEY_CFBundleDisplayName = fmanga;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Debug; };
+		F5DFA29F20F736203F7E71D3 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fmanga;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_FILE = Fmanga/Info.plist;
+			INFOPLIST_KEY_CFBundleDisplayName = fmanga;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Release; };
+		BF78C7CD56A2F21E5632EE6C = {isa = XCConfigurationList; buildConfigurations = (A83B5DE9D242E1002AC4A4D8, F5DFA29F20F736203F7E71D3, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		ECC72CED2AFC0DB5A3AC1C29 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fmanga.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fmanga";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fmanga.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Debug; };
+		ABE585425CF4FC138FE9A1A0 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fmanga.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fmanga";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fmanga.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Release; };
+		0BF16EE77BE8F6E1CFBE618A = {isa = XCConfigurationList; buildConfigurations = (ECC72CED2AFC0DB5A3AC1C29, ABE585425CF4FC138FE9A1A0, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = AAFD577A32A31B1C53D3CEAE;
+}

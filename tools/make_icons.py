@@ -3,7 +3,7 @@
 
     python3 tools/make_icons.py [path to a lucide-react package]
 
-The icons come from lucide-react (default: ../guru/node_modules/lucide-react). The app icon needs Pillow (pip3 install pillow).
+The icons come from lucide-react (default: ../guru-web/node_modules/lucide-react). The app icon needs Pillow (pip3 install pillow).
 """
 import json
 import re
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru/node_modules/lucide-react"
+LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru-web/node_modules/lucide-react"
 OUT = ROOT / "Fmanga/Assets.xcassets"
 ICONS = ["arrow-left", "arrow-right", "arrow-up-down", "bookmark", "download", "list-filter", "refresh-cw", "search", "server", "settings", "x"]
 INFO = {"info": {"author": "xcode", "version": 1}}
